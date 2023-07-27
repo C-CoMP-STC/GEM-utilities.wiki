@@ -1,5 +1,1 @@
-# Welcome to the GEM-utilities wiki!
-
-## Installation
-
-## Contributing
+Please find all documentation for GEM-utilities on our website.
